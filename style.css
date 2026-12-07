@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #183153;
+    color: white;
+    padding: 30px;
+}
+
+section {
+    background-color: white;
+    margin: 40px auto;
+    padding: 30px;
+    width: 70%;
+    border-radius: 10px;
+}
+
+h2, h3 {
+    color: #183153;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+}
+
+.status {
+    color: green;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #183153;
+    color: white;
+    padding: 15px;
+}
